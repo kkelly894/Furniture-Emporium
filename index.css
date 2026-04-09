@@ -1,0 +1,64 @@
+body {
+  background-color: #2e201c;
+}
+
+h1 {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  text-align: center;
+  border-bottom: 5px solid #8d5e2f;
+  padding-bottom: 1em;
+  color: #e8e3dd;
+}
+
+#tagline {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  text-align: center;
+  font-weight: 700;
+  padding: 1em;
+  color: #e8e3dd;
+}
+
+.furniture-piece {
+  background-color: #ece7e2;
+  text-align: center;
+  border: 5px solid #724935;
+  border-radius: 20px;
+  margin: 10px;
+  padding: 2em;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  width: 700px;
+}
+
+#name {
+  color: #724935;
+  margin: -3px;
+}
+
+p {
+  font-weight: 700;
+}
+
+button {
+  background-color: #724935;
+  border-radius: 10px;
+  margin-top: 20px;
+  padding: 0.5rem;
+  border-color: #724935;
+  color: #ffffff;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  width: 125px;
+}
+
+.parent-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
